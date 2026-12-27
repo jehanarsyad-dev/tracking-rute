@@ -1,0 +1,38 @@
+simpul,status,node_osm,snap_m,geser_csv_m,jalan,kelas,peringatan
+A,lokasi,5610952780,0,138,(tanpa nama) / Gang Sadewa / Gang Yudhistira,residential,
+B,estimasi,6807176502,0,51,(tanpa nama) / Jalan Imogiri Barat,residential / secondary,
+C,estimasi,3214962699,0,92,(tanpa nama) / Jalan Brigadir Jenderal Katamso,living_street / secondary,
+D,estimasi,7587990513,0,90,(tanpa nama) / Jalan K. Haji Wakhid Hasyim,residential / secondary,
+E,estimasi,5778450009,0,243,Jalan Haji Oemar Said Cokroaminoto / Tegalmulyo,primary / residential,geser CSV besar
+F,estimasi,7594785823,0,165,"(tanpa nama) / Jalan Sutopadan / ['Jalan Soragan', 'Jalan Sutopadan']",residential / tertiary,
+G,estimasi,6138321888,0,147,(tanpa nama) / Jalan Soragan,living_street / tertiary,
+H,estimasi,2374698532,0,220,Jalan Johar / Jalan Warkudoro,residential / tertiary,geser CSV besar
+I,estimasi,5603434320,0,29,(tanpa nama) / Jalan Ringroad Barat,living_street / tertiary,
+J,estimasi,2537421966,0,133,(tanpa nama) / Jalan Kabupaten,residential / secondary,
+K,estimasi,2203020781,0,38,(tanpa nama) / Jalan Cempaka / Jalan PJKA,residential / secondary,
+L,estimasi,8450434651,0,111,(tanpa nama) / Jalan Dokter Radjimin,residential / secondary,
+M,estimasi,2134807147,0,39,Gang Titin / Jalan Turi,secondary / unclassified,
+N,estimasi,8457050621,0,13,(tanpa nama),residential,
+O,estimasi,1654437077,0,65,(tanpa nama) / Jalan Agrowisata,residential,
+P,estimasi,2546692678,0,169,Jalan Kalirase / Jalan Perumahan GKBI,residential,
+Q,lokasi,8456337141,0,43,(tanpa nama),residential,
+T1,estimasi,6818480645,0,125,(tanpa nama) / Jalan Sisingamangaraja,residential / secondary,
+T2,estimasi,448828744,0,262,Jalan Mayor Jenderal Donald Isaac Panjaitan / Jalan Suryodiningratan,secondary / tertiary,geser CSV besar
+T3,estimasi,1707864088,0,59,(tanpa nama) / Jalan Mayor Jenderal Sutoyo,primary / residential,
+T4,estimasi,1368762076,0,30,Jalan Haji Agus Salim / Jalan Taqwa,residential / tertiary,
+T5,estimasi,7650806688,0,117,Jalan Alun Alun Utara / Jalan Kauman,residential / tertiary,
+T6,estimasi,5149680047,0,51,(tanpa nama),residential,
+T7,estimasi,5149679761,0,219,Jalan Kanoman / Jalan Sadewa,residential / tertiary,geser CSV besar
+T8,estimasi,6820179195,0,50,(tanpa nama) / Jalan Johar,living_street / tertiary,
+T9,estimasi,2374698481,0,163,"Jalan Banyumeneng / Jalan Sadewa / Jalan Werkudara / ['Jalan Tata Bumi Selatan', 'Jalan Banyumeneng']",living_street / tertiary,
+T10,estimasi,3681803687,0,169,Jalan Jawa / Jalan Mojo / Jalan Nogotirto,residential / tertiary,
+T11,estimasi,3331216493,0,274,(tanpa nama) / Jalan Kabupaten,residential / secondary,geser CSV besar
+T12,estimasi,5825106267,0,64,(tanpa nama) / Jalan Kebon Agung,residential / secondary,
+T13,estimasi,5601295101,0,50,(tanpa nama) / Jalan Kebon Agung,residential / secondary,
+T14,estimasi,5601530116,0,93,(tanpa nama),residential,
+T15,estimasi,8450374596,0,171,(tanpa nama),residential,
+T16,estimasi,3699332437,0,26,(tanpa nama),residential,
+T17,estimasi,6810876035,0,253,(tanpa nama) / Jalan Turi,residential / secondary,geser CSV besar
+T18,estimasi,8456439799,0,11,(tanpa nama),residential,
+T19,estimasi,2130476122,0,194,(tanpa nama) / Gang Klelen,residential,
+T20,estimasi,1654438458,0,37,(tanpa nama) / Jalan Sidomulyo,residential,
